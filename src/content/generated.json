@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "business-integration",
+    "language": "en",
+    "title": "Connecting the shop floor to business systems.",
+    "subtitle": "Odoo workflows and SAP Sales integration in franchise operations.",
+    "anonymousSubtitle": "Odoo workflows and SAP Sales integration for franchise operations.",
+    "date": "2026-12-10",
+    "category": "Business systems",
+    "tags": [
+      "Odoo",
+      "SAP",
+      "Integration"
+    ],
+    "status": "Resume-based summary",
+    "kind": "project",
+    "html": "<p>In a paint and building-materials business, Hall led Odoo ERP development for franchise operations and five additional group companies between March 2022 and March 2023.</p>\n<h2 id=\"business-requirements\">Business requirements</h2><p>The work translated business requirements into point-of-sale, inventory, and accounting workflows. Financial modules were aligned with Thai accounting and tax requirements.</p>\n<h2 id=\"integration-and-delivery\">Integration and delivery</h2><p>Hall integrated Odoo with SAP Sales, managed shared application infrastructure, and provided ERP support and troubleshooting. Delivery used Kanban and weekly Scrum meetings.</p>\n<h2 id=\"infrastructure\">Infrastructure</h2><p>The role included cloud management, load balancing, and CI/CD pipelines using Jenkins and GitHub Actions.</p>\n<h2 id=\"results-and-further-detail\">Results and further detail</h2><p>The resume documents the implementation and responsibilities. It does not provide adoption figures, interface specifications, or measured savings. A public retrospective can be added when approved details are available; company source code remains private.</p>\n",
+    "toc": [
+      {
+        "id": "business-requirements",
+        "text": "Business requirements"
+      },
+      {
+        "id": "integration-and-delivery",
+        "text": "Integration and delivery"
+      },
+      {
+        "id": "infrastructure",
+        "text": "Infrastructure"
+      },
+      {
+        "id": "results-and-further-detail",
+        "text": "Results and further detail"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "business-integration",
+    "language": "th",
+    "title": "เชื่อมงานหน้าร้านเข้ากับระบบธุรกิจ",
+    "subtitle": "พัฒนาขั้นตอนงานใน Odoo และเชื่อม SAP Sales สำหรับธุรกิจแฟรนไชส์",
+    "anonymousSubtitle": "พัฒนาขั้นตอนงานใน Odoo และเชื่อม SAP Sales สำหรับธุรกิจแฟรนไชส์",
+    "date": "2026-12-10",
+    "category": "Business systems",
+    "tags": [
+      "Odoo",
+      "SAP",
+      "Integration"
+    ],
+    "status": "สรุปจากเรซูเม่",
+    "kind": "project",
+    "html": "<p>ในธุรกิจสีและวัสดุก่อสร้าง Hall ดูแลการพัฒนา Odoo ERP ให้ธุรกิจแฟรนไชส์และบริษัทในเครืออีก 5 แห่ง ระหว่างเดือนมีนาคม 2022 ถึงมีนาคม 2023</p>\n<h2 id=\"ความต-องการทางธ-รก-จ\">ความต้องการทางธุรกิจ</h2><p>นำความต้องการของฝ่ายธุรกิจมาออกแบบขั้นตอนขายหน้าร้าน สินค้าคงคลัง และบัญชี โดยพัฒนางานบัญชีให้สอดคล้องกับข้อกำหนดบัญชีและภาษีไทย</p>\n<h2 id=\"การเช-อมต-อและส-งมอบงาน\">การเชื่อมต่อและส่งมอบงาน</h2><p>เชื่อม Odoo กับ SAP Sales ดูแลโครงสร้างพื้นฐานที่แอปพลิเคชันใช้ร่วมกัน และช่วยผู้ใช้ตรวจสอบและแก้ปัญหา ERP โดยจัดงานด้วย Kanban และประชุม Scrum รายสัปดาห์</p>\n<h2 id=\"โครงสร-างพ-นฐาน\">โครงสร้างพื้นฐาน</h2><p>งานครอบคลุมการดูแลคลาวด์ Load Balancing และกระบวนการส่งโค้ดขึ้นระบบด้วย Jenkins และ GitHub Actions</p>\n<h2 id=\"ผลล-พธ-และรายละเอ-ยดท-รอเพ-มเต-ม\">ผลลัพธ์และรายละเอียดที่รอเพิ่มเติม</h2><p>เรซูเม่ระบุงานพัฒนาและความรับผิดชอบ แต่ไม่ได้ให้จำนวนผู้ใช้ รายละเอียดการเชื่อมต่อ หรือตัวเลขที่ประหยัดได้ สามารถเพิ่มบทเรียนจากโครงการเมื่อมีข้อมูลที่อนุญาตให้เผยแพร่ โดยเก็บซอร์สโค้ดของบริษัทไว้เป็นข้อมูลภายใน</p>\n",
+    "toc": [
+      {
+        "id": "ความต-องการทางธ-รก-จ",
+        "text": "ความต้องการทางธุรกิจ"
+      },
+      {
+        "id": "การเช-อมต-อและส-งมอบงาน",
+        "text": "การเชื่อมต่อและส่งมอบงาน"
+      },
+      {
+        "id": "โครงสร-างพ-นฐาน",
+        "text": "โครงสร้างพื้นฐาน"
+      },
+      {
+        "id": "ผลล-พธ-และรายละเอ-ยดท-รอเพ-มเต-ม",
+        "text": "ผลลัพธ์และรายละเอียดที่รอเพิ่มเติม"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "cloud-migration",
+    "language": "en",
+    "title": "A cloud move with a measurable difference.",
+    "subtitle": "Migrating shared business systems from DigitalOcean to AWS.",
+    "date": "2026-12-10",
+    "category": "Cloud infrastructure",
+    "tags": [
+      "AWS",
+      "DigitalOcean",
+      "CI/CD"
+    ],
+    "status": "Resume-based summary",
+    "kind": "project",
+    "html": "<p>In a multi-company business, Hall worked with AWS to move shared ERP, warehouse, and order systems from DigitalOcean. The resume reports a reduction of more than 50% in cloud infrastructure costs.</p>\n<h2 id=\"business-requirements\">Business requirements</h2><p>Shared business systems needed infrastructure planning alongside application delivery. Hall owned system design and cloud selection, evaluated vendors, and presented shortlisted options for executive approval.</p>\n<h2 id=\"technical-work\">Technical work</h2><p>The work included cloud load balancing, cross-Availability Zone disaster recovery, and automated deployments with Jenkins and GitHub Actions.</p>\n<h2 id=\"result-and-limits\">Result and limits</h2><p>The cost reduction is reported in the supplied resume. Exact spend, architecture sizing, migration dates, downtime, and recovery objectives are not provided. These are not inferred here.</p>\n<h2 id=\"lessons-to-document\">Lessons to document</h2><p>An owner-written migration retrospective, service-level trade-offs, and the measurement basis for the cost comparison would extend this summary. Internal configuration and client data remain private.</p>\n",
+    "toc": [
+      {
+        "id": "business-requirements",
+        "text": "Business requirements"
+      },
+      {
+        "id": "technical-work",
+        "text": "Technical work"
+      },
+      {
+        "id": "result-and-limits",
+        "text": "Result and limits"
+      },
+      {
+        "id": "lessons-to-document",
+        "text": "Lessons to document"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "cloud-migration",
+    "language": "th",
+    "title": "ย้ายระบบคลาวด์และลดต้นทุนได้มากกว่า 50%",
+    "subtitle": "ย้ายระบบธุรกิจที่ใช้ร่วมกันจาก DigitalOcean ไป AWS",
+    "date": "2026-12-10",
+    "category": "Cloud infrastructure",
+    "tags": [
+      "AWS",
+      "DigitalOcean",
+      "CI/CD"
+    ],
+    "status": "สรุปจากเรซูเม่",
+    "kind": "project",
+    "html": "<p>Hall ร่วมงานกับ AWS เพื่อย้ายระบบ ERP ระบบคลังสินค้า และระบบจัดการคำสั่งซื้อของกลุ่มบริษัทจาก DigitalOcean โดยเรซูเม่ระบุว่าลดต้นทุนโครงสร้างพื้นฐานคลาวด์ได้มากกว่า 50%</p>\n<h2 id=\"ความต-องการทางธ-รก-จ\">ความต้องการทางธุรกิจ</h2><p>การดูแลระบบธุรกิจร่วมกันต้องวางแผนโครงสร้างพื้นฐานควบคู่กับการพัฒนาแอปพลิเคชัน Hall รับผิดชอบการออกแบบระบบ เลือกคลาวด์ ประเมินผู้ขาย และนำเสนอตัวเลือกให้ผู้บริหารอนุมัติ</p>\n<h2 id=\"งานด-านเทคน-ค\">งานด้านเทคนิค</h2><p>ตั้งค่า Load Balancing วางระบบกู้คืนข้าม Availability Zone และจัดทำกระบวนการส่งโค้ดขึ้นระบบด้วย Jenkins และ GitHub Actions</p>\n<h2 id=\"ผลล-พธ-และขอบเขตข-อม-ล\">ผลลัพธ์และขอบเขตข้อมูล</h2><p>ตัวเลขต้นทุนที่ลดลงอ้างอิงจากเรซูเม่ ซึ่งไม่ได้ระบุค่าใช้จ่ายจริง ขนาดระบบ วันย้ายระบบ ระยะเวลาหยุดให้บริการ หรือเป้าหมายการกู้คืน</p>\n<h2 id=\"ข-อม-ลท-ย-งรอเพ-มเต-ม\">ข้อมูลที่ยังรอเพิ่มเติม</h2><p>รายละเอียดบทเรียนจากการย้ายระบบ เหตุผลในการเลือกบริการ และวิธีเปรียบเทียบต้นทุน ยังรอเจ้าของผลงานให้ข้อมูลเพิ่มเติม โดยไม่เปิดเผยการตั้งค่าภายในหรือข้อมูลลูกค้า</p>\n",
+    "toc": [
+      {
+        "id": "ความต-องการทางธ-รก-จ",
+        "text": "ความต้องการทางธุรกิจ"
+      },
+      {
+        "id": "งานด-านเทคน-ค",
+        "text": "งานด้านเทคนิค"
+      },
+      {
+        "id": "ผลล-พธ-และขอบเขตข-อม-ล",
+        "text": "ผลลัพธ์และขอบเขตข้อมูล"
+      },
+      {
+        "id": "ข-อม-ลท-ย-งรอเพ-มเต-ม",
+        "text": "ข้อมูลที่ยังรอเพิ่มเติม"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "order-processing",
+    "language": "en",
+    "title": "From 10 to 1,000+ orders. In three minutes.",
+    "subtitle": "Go services, a Kafka-backed queue, and careful database tuning in a multi-company business.",
+    "anonymousSubtitle": "Go services, a Kafka-backed queue, and careful database tuning for order processing.",
+    "date": "2026-12-10",
+    "category": "Business systems",
+    "tags": [
+      "Go",
+      "Kafka",
+      "SQL",
+      "OMS"
+    ],
+    "status": "Resume-based summary",
+    "kind": "project",
+    "html": "<p>The resume records a substantial change in order-processing throughput in a multi-company business: from 10 to more than 1,000 orders in three minutes. The work combined application architecture with attention to database behavior.</p>\n<h2 id=\"the-operational-problem\">The operational problem</h2><p>Marketplace orders, B2B dispatch deadlines, and store pickup have different fulfillment needs. The broader ERP, WMS, and OMS environment supported 24 group companies. Stock reservation also had to account for live commerce, dropship, modern trade, and consignment.</p>\n<h2 id=\"the-engineering-work\">The engineering work</h2><p>Hall built order-processing microservices in Go and introduced a Kafka-backed order queue. Implementation included tuning workers, addressing excessive database connections, and optimizing SQL queries.</p>\n<h2 id=\"reported-result\">Reported result</h2><p>The resume reports growth from 10 to over 1,000 orders processed in a three-minute interval. It does not specify the test environment, order mix, percentile latency, or sustained peak throughput. This portfolio preserves that scope instead of treating the figure as a general service guarantee.</p>\n<h2 id=\"architecture-and-implementation-boundaries\">Architecture and implementation boundaries</h2><p>The public architecture desk includes an illustrative queue pattern. Company topology, schemas, deployment configuration, and source code are not published here.</p>\n<h2 id=\"what-this-case-illustrates\">What this case illustrates</h2><p>Queue adoption and database tuning were both part of the work. The documented result should be read as an outcome of the combined changes. A detailed retrospective and workload measurements remain to be added by the owner.</p>\n",
+    "toc": [
+      {
+        "id": "the-operational-problem",
+        "text": "The operational problem"
+      },
+      {
+        "id": "the-engineering-work",
+        "text": "The engineering work"
+      },
+      {
+        "id": "reported-result",
+        "text": "Reported result"
+      },
+      {
+        "id": "architecture-and-implementation-boundaries",
+        "text": "Architecture and implementation boundaries"
+      },
+      {
+        "id": "what-this-case-illustrates",
+        "text": "What this case illustrates"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "order-processing",
+    "language": "th",
+    "title": "จาก 10 เป็นมากกว่า 1,000 คำสั่งซื้อ ภายใน 3 นาที",
+    "subtitle": "พัฒนาบริการด้วย Go จัดคิวด้วย Kafka และปรับการทำงานของฐานข้อมูลในกลุ่มบริษัท",
+    "anonymousSubtitle": "พัฒนาบริการด้วย Go จัดคิวด้วย Kafka และปรับฐานข้อมูลสำหรับประมวลผลคำสั่งซื้อ",
+    "date": "2026-12-10",
+    "category": "Business systems",
+    "tags": [
+      "Go",
+      "Kafka",
+      "SQL",
+      "OMS"
+    ],
+    "status": "สรุปจากเรซูเม่",
+    "kind": "project",
+    "html": "<p>เรซูเม่ระบุผลการปรับปรุงระบบประมวลผลคำสั่งซื้อของกลุ่มบริษัท จาก 10 เป็นมากกว่า 1,000 คำสั่งซื้อใน 3 นาที งานนี้ครอบคลุมทั้งโครงสร้างแอปพลิเคชันและการทำงานของฐานข้อมูล</p>\n<h2 id=\"โจทย-จากงานปฏ-บ-ต-การ\">โจทย์จากงานปฏิบัติการ</h2><p>คำสั่งซื้อจาก Marketplace การส่งสินค้า B2B ตามกำหนด และการรับสินค้าที่สาขา มีขั้นตอนจัดส่งต่างกัน ระบบ ERP, WMS และ OMS ที่ทีมดูแลรองรับบริษัทในเครือ 24 แห่ง และต้องกำหนดการจองสินค้าสำหรับงานขายผ่านไลฟ์ Dropship, Modern Trade และการฝากขายด้วย</p>\n<h2 id=\"งานท-พ-ฒนา\">งานที่พัฒนา</h2><p>Hall พัฒนา Microservices ด้วย Go และนำ Kafka มาใช้จัดคิวคำสั่งซื้อ พร้อมปรับการทำงานของ worker ลดปัญหาการเปิดการเชื่อมต่อฐานข้อมูลมากเกินไป และปรับคำสั่ง SQL</p>\n<h2 id=\"ผลล-พธ-ตามเรซ-เม\">ผลลัพธ์ตามเรซูเม่</h2><p>ระบบประมวลผลได้มากกว่า 1,000 คำสั่งซื้อในช่วงเวลา 3 นาที จากเดิม 10 คำสั่งซื้อ เรซูเม่ไม่ได้ระบุสภาพแวดล้อมทดสอบ ประเภทคำสั่งซื้อ หรืออัตราประมวลผลสูงสุดที่ทำได้ต่อเนื่อง จึงใช้ตัวเลขนี้เฉพาะตามขอบเขตที่มีข้อมูล</p>\n<h2 id=\"ขอบเขตข-อม-ลท-เผยแพร\">ขอบเขตข้อมูลที่เผยแพร่</h2><p>หน้าแนวทางออกแบบระบบมีแผนภาพคิวตัวอย่าง โดยไม่ได้เปิดเผยโครงสร้างฐานข้อมูล การติดตั้ง หรือซอร์สโค้ดของบริษัท</p>\n<h2 id=\"ประเด-นท-ได-จากกรณ-น\">ประเด็นที่ได้จากกรณีนี้</h2><p>งานนี้ปรับทั้งระบบคิวและฐานข้อมูล จึงควรอ่านผลลัพธ์ว่าเกิดจากงานที่ทำร่วมกัน ส่วนบทเรียนจากโครงการและรายละเอียดการวัดผลยังรอเจ้าของผลงานให้ข้อมูลเพิ่มเติม</p>\n",
+    "toc": [
+      {
+        "id": "โจทย-จากงานปฏ-บ-ต-การ",
+        "text": "โจทย์จากงานปฏิบัติการ"
+      },
+      {
+        "id": "งานท-พ-ฒนา",
+        "text": "งานที่พัฒนา"
+      },
+      {
+        "id": "ผลล-พธ-ตามเรซ-เม",
+        "text": "ผลลัพธ์ตามเรซูเม่"
+      },
+      {
+        "id": "ขอบเขตข-อม-ลท-เผยแพร",
+        "text": "ขอบเขตข้อมูลที่เผยแพร่"
+      },
+      {
+        "id": "ประเด-นท-ได-จากกรณ-น",
+        "text": "ประเด็นที่ได้จากกรณีนี้"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "operations-before-software",
+    "language": "en",
+    "title": "The workflow comes before the software.",
+    "subtitle": "A reading of the operational themes in Hall’s career.",
+    "date": "2026-12-10",
+    "category": "Engineering practice",
+    "tags": [
+      "ERP",
+      "Operations",
+      "Leadership"
+    ],
+    "status": "Resume-based summary",
+    "kind": "article",
+    "html": "<p>Across the supplied career history, recurring work includes understanding requirements, implementing operational workflows, supporting users, and coordinating technical delivery. This is an editorial reading of the resume, rather than an attributed quotation.</p>\n<h2 id=\"different-channels-different-work\">Different channels, different work</h2><p>The multi-company ERP experience describes marketplace fulfillment, B2B dispatch against service commitments, and O2O pickup based on store stock. These are distinct business processes even when they share an order system.</p>\n<h2 id=\"delivery-continues-after-launch\">Delivery continues after launch</h2><p>The career history includes end-user support in a junior development role, shared application infrastructure in a software development and project coordination role, and helpdesk workflows and SLA tracking in a multi-company business. Support appears alongside software delivery throughout the record.</p>\n<h2 id=\"the-role-of-technical-leadership\">The role of technical leadership</h2><p>In a multi-company business, leadership included developers and support staff. The record links engineering decisions with delivery coordination, vendor evaluation, and user training.</p>\n",
+    "toc": [
+      {
+        "id": "different-channels-different-work",
+        "text": "Different channels, different work"
+      },
+      {
+        "id": "delivery-continues-after-launch",
+        "text": "Delivery continues after launch"
+      },
+      {
+        "id": "the-role-of-technical-leadership",
+        "text": "The role of technical leadership"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "operations-before-software",
+    "language": "th",
+    "title": "ทำความเข้าใจขั้นตอนงานก่อนพัฒนาซอฟต์แวร์",
+    "subtitle": "มองประสบการณ์ของ Hall ผ่านงานปฏิบัติการที่ระบบต้องรองรับ",
+    "date": "2026-12-10",
+    "category": "Engineering practice",
+    "tags": [
+      "ERP",
+      "Operations",
+      "Leadership"
+    ],
+    "status": "สรุปจากเรซูเม่",
+    "kind": "article",
+    "html": "<p>ประวัติในเรซูเม่สะท้อนงานหลายด้านที่ทำอย่างต่อเนื่อง ได้แก่ การทำความเข้าใจความต้องการ การพัฒนาขั้นตอนปฏิบัติงาน การช่วยผู้ใช้ และการประสานงานส่งมอบ บทความนี้เป็นการเรียบเรียงจากประวัติ ไม่ใช่คำพูดที่อ้างจากเจ้าของผลงานโดยตรง</p>\n<h2 id=\"ช-องทางขายต-างก-น-ข-นตอนงานก-ต-างก-น\">ช่องทางขายต่างกัน ขั้นตอนงานก็ต่างกัน</h2><p>งานดูแลระบบของกลุ่มบริษัทครอบคลุมการจัดส่งจาก Marketplace งาน B2B ที่ต้องส่งตามกำหนด และการรับสินค้าที่สาขาตามสินค้าที่มีอยู่ แม้ใช้ระบบคำสั่งซื้อร่วมกัน แต่แต่ละงานมีเงื่อนไขต่างกัน</p>\n<h2 id=\"งานย-งดำเน-นต-อหล-งเร-มใช-ระบบ\">งานยังดำเนินต่อหลังเริ่มใช้ระบบ</h2><p>ประวัติระบุงานช่วยผู้ใช้ในตำแหน่ง Junior Developer การดูแลโครงสร้างพื้นฐานร่วมกันในตำแหน่ง Software Developer &amp; Project Coordinator และการกำหนดขั้นตอนงาน Helpdesk พร้อมติดตาม SLA ในกลุ่มบริษัท งานสนับสนุนจึงเป็นส่วนหนึ่งของประสบการณ์ควบคู่กับงานพัฒนา</p>\n<h2 id=\"บทบาทของผ-นำท-มเทคน-ค\">บทบาทของผู้นำทีมเทคนิค</h2><p>ทีมที่ดูแลระบบของกลุ่มบริษัทมีทั้งนักพัฒนาและเจ้าหน้าที่สนับสนุน ประสบการณ์จึงเชื่อมการตัดสินใจด้านวิศวกรรมกับการส่งมอบ การประเมินผู้ขาย และการอบรมผู้ใช้</p>\n",
+    "toc": [
+      {
+        "id": "ช-องทางขายต-างก-น-ข-นตอนงานก-ต-างก-น",
+        "text": "ช่องทางขายต่างกัน ขั้นตอนงานก็ต่างกัน"
+      },
+      {
+        "id": "งานย-งดำเน-นต-อหล-งเร-มใช-ระบบ",
+        "text": "งานยังดำเนินต่อหลังเริ่มใช้ระบบ"
+      },
+      {
+        "id": "บทบาทของผ-นำท-มเทคน-ค",
+        "text": "บทบาทของผู้นำทีมเทคนิค"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "research-to-business",
+    "language": "en",
+    "title": "When research meets a business question.",
+    "subtitle": "Association rules and customer clustering in construction retail.",
+    "date": "2026-12-10",
+    "category": "Research",
+    "tags": [
+      "Research",
+      "Customer clustering",
+      "Data"
+    ],
+    "status": "Resume-based summary",
+    "kind": "article",
+    "html": "<p>The supplied resume includes a 2023 research publication by Chairoj Lorpaiboon and Wirat Jareevongpiboon: <em>Hybrid-Dimension Association Rule and Customer Clustering: Case study in Construction Business</em>.</p>\n<h2 id=\"publication-record\">Publication record</h2><p>The work appears in the proceedings of the 14th National Science Research Conference, pages 1204–1214. The publication citation is included in the downloadable public resume.</p>\n<h2 id=\"the-subject\">The subject</h2><p>The title connects association rules with customer clustering in a construction business case study. This editorial entry records the publication and its subject. It is not a new research paper or a claim of production implementation.</p>\n<h2 id=\"read-the-source\">Read the source</h2><p>The downloadable resume lists the publication record. The full paper and a verified public publication URL have not been supplied, so neither is fabricated here.</p>\n",
+    "toc": [
+      {
+        "id": "publication-record",
+        "text": "Publication record"
+      },
+      {
+        "id": "the-subject",
+        "text": "The subject"
+      },
+      {
+        "id": "read-the-source",
+        "text": "Read the source"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "research-to-business",
+    "language": "th",
+    "title": "เมื่องานวิจัยเริ่มจากคำถามของธุรกิจ",
+    "subtitle": "ศึกษากฎความสัมพันธ์และการจัดกลุ่มลูกค้าในธุรกิจก่อสร้าง",
+    "date": "2026-12-10",
+    "category": "Research",
+    "tags": [
+      "Research",
+      "Customer clustering",
+      "Data"
+    ],
+    "status": "สรุปจากเรซูเม่",
+    "kind": "article",
+    "html": "<p>เรซูเม่ที่ได้รับมีผลงานวิจัยปี 2023 ของ Chairoj Lorpaiboon และ Wirat Jareevongpiboon ชื่อ <em>Hybrid-Dimension Association Rule and Customer Clustering: Case study in Construction Business</em></p>\n<h2 id=\"ข-อม-ลการเผยแพร\">ข้อมูลการเผยแพร่</h2><p>ผลงานอยู่ในรายงานสืบเนื่องจากการประชุมวิชาการวิทยาศาสตร์วิจัยครั้งที่ 14 หน้า 1204–1214 และมีรายการอ้างอิงผลงานในเรซูเม่ฉบับดาวน์โหลด</p>\n<h2 id=\"เร-องท-ศ-กษา\">เรื่องที่ศึกษา</h2><p>ชื่อผลงานกล่าวถึงการใช้กฎความสัมพันธ์ร่วมกับการจัดกลุ่มลูกค้าในกรณีศึกษาธุรกิจก่อสร้าง บทความนี้บันทึกข้อมูลการเผยแพร่และหัวข้อวิจัย ไม่ได้อ้างว่าเป็นงานวิจัยใหม่หรือระบบที่นำไปใช้งานจริงแล้ว</p>\n<h2 id=\"ข-อม-ลอ-างอ-ง\">ข้อมูลอ้างอิง</h2><p>เรซูเม่ฉบับดาวน์โหลดมีรายการอ้างอิงผลงาน ส่วนบทความฉบับเต็มและลิงก์เผยแพร่สาธารณะยังไม่มีข้อมูลยืนยัน</p>\n",
+    "toc": [
+      {
+        "id": "ข-อม-ลการเผยแพร",
+        "text": "ข้อมูลการเผยแพร่"
+      },
+      {
+        "id": "เร-องท-ศ-กษา",
+        "text": "เรื่องที่ศึกษา"
+      },
+      {
+        "id": "ข-อม-ลอ-างอ-ง",
+        "text": "ข้อมูลอ้างอิง"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "queue-pattern",
+    "language": "en",
+    "title": "A queue between receiving and processing.",
+    "subtitle": "An illustrative pattern for asynchronous order work.",
+    "date": "2026-12-10",
+    "category": "System design",
+    "tags": [
+      "Kafka",
+      "Queues",
+      "Trade-offs"
+    ],
+    "status": "Illustrative design note",
+    "diagram": "queue",
+    "kind": "architecture",
+    "html": "<p>This is an illustrative design note, not a diagram of a company’s production infrastructure. The resume confirms Go order services and a Kafka-backed queue; the simplified pattern below explains the roles without asserting internal details.</p>\n<h2 id=\"context-and-decision\">Context and decision</h2><p>Separate incoming requests from background processing with a queue. A producer records work, workers process it, and application data stores the resulting business state.</p>\n<h2 id=\"trade-offs\">Trade-offs</h2><p>Asynchronous processing adds queue lag, retry handling, and monitoring needs. Consumers may need duplicate protection depending on delivery semantics. A queue does not by itself remove database bottlenecks.</p>\n<h2 id=\"operational-questions\">Operational questions</h2><p>Before applying this pattern, define completion semantics, acceptable delay, retry limits, and ownership of failures. Measure the database and worker behavior together.</p>\n<h2 id=\"status-of-this-decision-record\">Status of this decision record</h2><p>Proposed educational example. It is not an internal architecture decision record, and no guarantees about delivery or production scale are implied.</p>\n",
+    "toc": [
+      {
+        "id": "context-and-decision",
+        "text": "Context and decision"
+      },
+      {
+        "id": "trade-offs",
+        "text": "Trade-offs"
+      },
+      {
+        "id": "operational-questions",
+        "text": "Operational questions"
+      },
+      {
+        "id": "status-of-this-decision-record",
+        "text": "Status of this decision record"
+      }
+    ],
+    "readingMinutes": 1
+  },
+  {
+    "slug": "queue-pattern",
+    "language": "th",
+    "title": "แยกการรับคำสั่งซื้อออกจากการประมวลผลด้วยคิว",
+    "subtitle": "ตัวอย่างการรับคำสั่งซื้อเข้าคิวเพื่อประมวลผลภายหลัง",
+    "date": "2026-12-10",
+    "category": "System design",
+    "tags": [
+      "Kafka",
+      "Queues",
+      "Trade-offs"
+    ],
+    "status": "ตัวอย่างแนวทางออกแบบ",
+    "diagram": "queue",
+    "kind": "architecture",
+    "html": "<p>บทความนี้เป็นตัวอย่างแนวทางออกแบบ ไม่ใช่แผนภาพระบบจริงของกลุ่มบริษัท เรซูเม่ระบุว่ามีบริการคำสั่งซื้อที่เขียนด้วย Go และคิวที่ใช้ Kafka ส่วนแผนภาพใช้เพื่ออธิบายหน้าที่ของแต่ละส่วนเท่านั้น</p>\n<h2 id=\"บร-บทและแนวทางท-เสนอ\">บริบทและแนวทางที่เสนอ</h2><p>แยกการรับคำสั่งซื้อออกจากการประมวลผลเบื้องหลังด้วยคิว ระบบรับงานบันทึกงานเข้าคิว worker นำงานไปทำ และฐานข้อมูลเก็บสถานะทางธุรกิจที่เกิดขึ้น</p>\n<h2 id=\"ส-งท-ต-องพ-จารณา\">สิ่งที่ต้องพิจารณา</h2><p>เมื่อแยกงานไปประมวลผลภายหลัง ต้องดูแลเวลารอในคิว การลองใหม่ และการติดตามสถานะ อาจต้องป้องกันการทำงานซ้ำตามลักษณะการส่งข้อความ การมีคิวเพียงอย่างเดียวไม่ได้แก้ปัญหาคอขวดของฐานข้อมูล</p>\n<h2 id=\"คำถามก-อนนำไปใช\">คำถามก่อนนำไปใช้</h2><p>ควรกำหนดว่างานสำเร็จเมื่อใด ยอมให้ล่าช้าได้เท่าไร ลองใหม่ได้กี่ครั้ง และใครรับผิดชอบเมื่อทำไม่สำเร็จ พร้อมวัดการทำงานของฐานข้อมูลและ worker ร่วมกัน</p>\n<h2 id=\"สถานะของบ-นท-กน\">สถานะของบันทึกนี้</h2><p>เป็นข้อเสนอตัวอย่างเพื่อการอธิบาย ไม่ใช่บันทึกการตัดสินใจภายในบริษัท และไม่ได้รับรองรูปแบบการส่งข้อมูลหรือขนาดระบบที่รองรับ</p>\n",
+    "toc": [
+      {
+        "id": "บร-บทและแนวทางท-เสนอ",
+        "text": "บริบทและแนวทางที่เสนอ"
+      },
+      {
+        "id": "ส-งท-ต-องพ-จารณา",
+        "text": "สิ่งที่ต้องพิจารณา"
+      },
+      {
+        "id": "คำถามก-อนนำไปใช",
+        "text": "คำถามก่อนนำไปใช้"
+      },
+      {
+        "id": "สถานะของบ-นท-กน",
+        "text": "สถานะของบันทึกนี้"
+      }
+    ],
+    "readingMinutes": 1
+  }
+]
